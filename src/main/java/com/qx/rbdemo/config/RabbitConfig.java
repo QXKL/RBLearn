@@ -1,3 +1,4 @@
+// 全局配置
 package com.qx.rbdemo.config;
 
 import org.springframework.amqp.core.*;

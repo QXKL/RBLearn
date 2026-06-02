@@ -8,4 +8,9 @@ spring:
     username: guest
     password: guest
 
+    listener:
+      simple:
+        acknowledge-mode: manual # ????ACK
+
+
 
