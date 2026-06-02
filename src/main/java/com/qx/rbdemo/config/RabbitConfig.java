@@ -1,4 +1,4 @@
-// 全局配置
+// 基础教学配置
 package com.qx.rbdemo.config;
 
 import org.springframework.amqp.core.*;
