@@ -10,7 +10,15 @@ spring:
 
     listener:
       simple:
-        acknowledge-mode: manual # ????ACK
+        acknowledge-mode: manual # ACK
+
+    # confirm && return
+    publisher-confirm-type: correlated
+    publisher-returns: true
+
+    # if mandatory is false, ReturnCallback will not be called when routeing fails
+    template:
+      mandatory: true
 
 
 

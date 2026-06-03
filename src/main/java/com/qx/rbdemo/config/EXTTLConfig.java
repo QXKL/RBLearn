@@ -53,4 +53,19 @@ public class EXTTLConfig {
                 .deadLetterRoutingKey("ex_dead")
                 .build();
     }
+
+    // 下面的交换机和绑定，理论上来说，不加也行。但是为了贴合实际生产环境，还是加上了
+    // 同样的，发送端也进行了修改。如果运行时遇到报错，可以考虑现在控制面板将order队列删除
+    @Bean
+    public DirectExchange orderExchange() {
+        return new DirectExchange("ex_order_exchange");
+    }
+
+    @Bean
+    public Binding orderBinding() {
+        return BindingBuilder
+                .bind(OrderTTLQueue())
+                .to(orderExchange())
+                .with("ex_order.#");
+    }
 }

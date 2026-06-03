@@ -15,6 +15,6 @@ public class EXOrderSender {
 
     public void createOrder(long id) {
         log.info("用户创建订单，订单id: {}", id);
-        rabbitTemplate.convertAndSend("ex_order_ttl_queue", id);
+        rabbitTemplate.convertAndSend("ex_order_exchange", "ex_order", id);
     }
 }
