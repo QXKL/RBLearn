@@ -14,7 +14,7 @@ import java.io.IOException;
 @Data
 @Slf4j
 @Component
-public class RBErrReceiver {
+public class RBAckNackReceiver {
     // 这个需要结合rabbitmq一起看
     private int NackCounter = 0;
 

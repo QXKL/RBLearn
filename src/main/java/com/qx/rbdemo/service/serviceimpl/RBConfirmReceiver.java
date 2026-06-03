@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 
 @Slf4j
 @Component
-public class ConfirmReceiver {
+public class RBConfirmReceiver {
 
     @RabbitListener(queues = "confirm_queue")
     public void receive(String msg) {

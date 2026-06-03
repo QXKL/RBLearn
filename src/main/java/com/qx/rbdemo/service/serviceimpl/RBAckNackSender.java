@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
 @Data
 @Slf4j
 @Component
-public class RBErrSender {
+public class RBAckNackSender {
     @Autowired
     private RabbitTemplate rabbitTemplate;
 

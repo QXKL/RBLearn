@@ -10,7 +10,7 @@ import java.util.UUID;
 
 @Slf4j
 @Component
-public class ConfirmSender {
+public class RBConfirmSender {
 
     @Autowired
     private RabbitTemplate rabbitTemplate;

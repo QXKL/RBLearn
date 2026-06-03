@@ -1,15 +1,15 @@
 package com.qx.rbdemo.service;
 
-import com.qx.rbdemo.service.serviceimpl.ConfirmSender;
+import com.qx.rbdemo.service.serviceimpl.RBConfirmSender;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ConfirmTest {
+class RBConfirmTest {
 
     @Autowired
-    private ConfirmSender sender;
+    private RBConfirmSender sender;
 
     @Test
     void testSuccess() throws InterruptedException {

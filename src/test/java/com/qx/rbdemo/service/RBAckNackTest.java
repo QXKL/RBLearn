@@ -1,14 +1,14 @@
 package com.qx.rbdemo.service;
 
-import com.qx.rbdemo.service.serviceimpl.RBErrSender;
+import com.qx.rbdemo.service.serviceimpl.RBAckNackSender;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-public class RBErrTest {
+public class RBAckNackTest {
     @Autowired
-    private RBErrSender errSender;
+    private RBAckNackSender errSender;
 
     @Test
     public void errSender() throws InterruptedException {

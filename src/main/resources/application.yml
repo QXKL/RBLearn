@@ -11,6 +11,7 @@ spring:
     listener:
       simple:
         acknowledge-mode: manual # ACK
+        prefetch: 1 # process one message at a time
 
     # confirm && return
     publisher-confirm-type: correlated
